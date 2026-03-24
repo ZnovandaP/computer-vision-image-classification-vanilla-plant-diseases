@@ -1,0 +1,4 @@
+Healthy	 0
+Black Spots	 1
+Red Spots	 2
+Rotten Stem	 3
